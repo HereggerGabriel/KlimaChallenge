@@ -5,7 +5,7 @@ Work happens on the `dev/prototype` branch (pushed to GitHub).
 
 **New session? Start here:** this file, then `docs/ARCHITECTURE.md`. Readable progress: [Project Log](https://claude.ai/artifact/5H3s9HaFLvgKiXJ3ESSi3j) (add a session row at the end of each session) · decisions of 21 Oct with reasons: [Status, Recap & Next Steps](https://claude.ai/artifact/1aqw6UxEwQtETnQbH9RZ8K).
 
-## Schedule (proposal, Oct 20, 2026)
+## Schedule (proposal, Oct 20, 2026; superseded by the weekly plan below)
 
 | Milestone | Dates | Status |
 |---|---|---|
@@ -13,11 +13,24 @@ Work happens on the `dev/prototype` branch (pushed to GitHub).
 | M2 Trip entry + fixes | Oct 20 | done |
 | M3 Data core | Oct 20 | done |
 | M4 Cloud backup | Nov 16 – Nov 22 | done Oct 21 |
-| Pilot test (5–8 people, 2 weeks) | Nov 30 – Dec 13 | runs in parallel with M5 |
+| Pilot test (5–8 people, 2 weeks) | Nov 30 – Dec 13 → moved, see weekly plan | runs in parallel with M5 |
 | M5 Polish + insights | Nov 23 – Dec 18 | |
 | M6 Study-ready | Dec 19 – Jan 10 | includes holidays |
 | Study | Jan 11 – Feb 21 | |
 | Analysis + writing | Feb 22 – Mar 31 | |
+
+## Weekly plan (draft Nov 27, 2026; pilot and study dates confirmed after the Nov 29 session)
+No work between Oct 21 and Nov 27, so the four-week lead is gone. From Nov 28 the user works 4–5 days a week, 4–8 h a day; one session ≈ one day. Session details: `docs/M5_PLAN.md`.
+
+| When | Sessions / tasks | Goal by the end |
+|---|---|---|
+| Sat Nov 28 | **S22a** — EAS access check, one native build (`expo-localization`, `expo-notifications`, i18next), edge-to-edge, `formatEuro` + "Ticket value", translation setup, first screens in German | new dev build installed |
+| Sun Nov 29 | **S22b** — remaining translations, German check on the phone; **decide pilot + study dates**; outline of the supervisor brief | app fully German/English; dates fixed |
+| Week 1, Nov 30 – Dec 6 | **S23** split screens + quick wins · **S24** onboarding (incl. "days a week" question), reminders, password reset, **privacy notice** (pulled forward from M6 for the pilot), migration 2 · **S25** weekly goal ladder + reward revocation, migration 3 · Claude prepares a 1–2 page **supervisor brief** (study design, baseline switch, consent/ethics questions, collected data, timeline) · user: **supervisor meeting**, **recruit pilot participants** | pilot APK ready |
+| Week 2, Dec 7 – 13 | **Pilot starts** (proposal Dec 7–20) · **S26** insights, CO₂ source, fitted quests · **S27** journey map, seasonal, surprises, community total, app icon (designed together), accessibility · fixes from pilot feedback · Dec 13: ÖBB timetable change | M5 + M5b done |
+| Week 3, Dec 14 – 20 | **M6**: regenerate stations/fares from 2027 ÖBB data, check 2027 KlimaTicket prices, study code + consent + "leave study", own/comparing flag, game switch, email confirmation decision, questionnaire drafts · pilot ends → evaluate | study features done |
+| Week 4, Dec 21 – 27 (holidays, fewer days) | pilot fixes, weekly export + analysis script, TestFlight (if Apple account), final test round on Android + iPhone (PP5) | study build candidate |
+| Dec 28 – Jan 10 | buffer, participant onboarding material, final study build | study starts Jan 11 |
 
 ## Design decisions (Oct 20, 2026)
 - **Sign-in:** anonymous by default (Supabase anonymous sign-in, no email needed). Users can optionally create an account, which upgrades the same user ID.
